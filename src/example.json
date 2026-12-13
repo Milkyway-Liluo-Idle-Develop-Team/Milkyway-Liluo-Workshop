@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "items": {
+    "sample_stone": {
+      "name": "示例石块",
+      "classification": "resources",
+      "equipment": false,
+      "tool": false,
+      "upgradable": false
+    }
+  },
+  "scenes": {
+    "village": {
+      "name": "示例村庄",
+      "unlock_requirements": []
+    }
+  },
+  "events": {
+    "sample_trip": {
+      "type": "upgrade",
+      "name": "示例活动",
+      "map": "village",
+      "requirements": [],
+      "need_skill": "none",
+      "description": "探索村庄"
+    }
+  },
+  "heat_types": {
+    "heat": {
+      "name": "热量",
+      "unlock_requirements": []
+    }
+  },
+  "enemies": {},
+  "battles": {},
+  "upgrade_profiles": {}
+}
